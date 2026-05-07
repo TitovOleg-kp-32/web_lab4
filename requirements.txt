@@ -1,0 +1,7 @@
+Flask
+requests
+PyJWT
+flask-sock
+websocket-client
+protobuf
+grpcio-tools

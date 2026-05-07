@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+message SubscriptionRequest {
+  repeated string symbols = 1;
+}
+
+message MarketUpdate {
+  string symbol = 1;
+  string price = 2;
+  int64 event_time = 3;
+}
